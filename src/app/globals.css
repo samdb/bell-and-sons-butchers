@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Taken from the shop front: green fascia, gold lettering, black awning. */
+  --color-fascia: #17342e;
+  --color-fascia-deep: #0f2420;
+  --color-gold: #c9a559;
+  --color-gold-soft: #e3cd98;
+  --color-cream: #f4eee2;
+  --color-paper: #fbf8f1;
+  --color-ink: #1b1b18;
+  --color-oxblood: #8c2b24;
+  --color-open: #3f9b62;
+
+  --font-serif: var(--font-lora), Georgia, serif;
+  --font-sans: var(--font-karla), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
